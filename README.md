@@ -25,7 +25,8 @@ I’ve built security products, led assessment programs, and helped engineering 
 | **[AQSEC](https://aqsec.co) · Founder & CEO** | Lead cybersecurity consulting and practical training across application security, cloud security, governance, and secure development. |
 | **[Cyber Evangelists](https://github.com/cyber-evangelists) · Founder & Security Lead** | Led security assessments, risk reviews, awareness programs, and incident-response exercises for finance and technology teams. |
 | **[Resecurity](https://www.resecurity.com/about-resecurity) · Former VAPT Automation Product Lead Consultant** | Worked on making vulnerability assessments more consistent across web applications, APIs, and infrastructure. |
-| **Attack Insights · Co-founder & former CTO** | Led the external attack surface management product from concept and MVP to launch, helping security teams see and prioritize internet-facing exposure. |
+| **[Simplex Technology Solutions](https://simplexsuite.com/) · GRC Manager** | Worked on ISO 27001 readiness, cloud and access-control reviews, and turning audit findings into remediation priorities and evidence. |
+| **[Attack Insights](https://attackinsights.ai/) · Co-founder & former CTO** | Led the external attack surface management product from concept and MVP to launch, helping security teams see and prioritize internet-facing exposure. |
 | **Surfaceer · Former Product Lead** | Worked on security product development, with a focus on attack surface management and threat intelligence. |
 | **AQIRA · In development at AQSEC** | Building an exposure-management product that turns asset discovery into a short, defensible list of what to fix first. |
 
@@ -58,6 +59,41 @@ I help teams turn security requirements into controls they can operate and evide
 1. **What can it touch?** Give each tool only the permissions and data it needs.
 2. **Who can approve the action?** Bind approval to the specific action. If the recipient changes, ask again.
 3. **What can we prove afterward?** Record what the agent requested, what the person approved, and what the system actually did.
+
+## GitHub at a glance
+
+<p align="center">
+  <a href="https://github.com/husnain-ce?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhusnain-ce&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;logo=github&amp;color=00a883" alt="Public repositories"/>
+  </a>
+  <a href="https://github.com/husnain-ce?tab=repositories&amp;sort=stargazers">
+    <img src="https://img.shields.io/github/stars/husnain-ce?affiliations=OWNER&amp;label=Repository%20stars&amp;style=flat-square&amp;logo=github&amp;color=00a883" alt="Stars received on owned repositories"/>
+  </a>
+  <a href="https://github.com/husnain-ce?tab=followers">
+    <img src="https://img.shields.io/github/followers/husnain-ce?label=Followers&amp;style=flat-square&amp;logo=github&amp;color=00a883" alt="GitHub followers"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/husnain-ce#contribution-graph">Contribution history</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/husnain-ce?tab=achievements">Achievements</a>
+  &nbsp;·&nbsp;
+  <a href="https://wakatime.com/@8cc8aa38-4041-409b-9d27-a85e5b897ad4">Coding activity</a>
+</p>
+
+<details>
+<summary><strong>Contribution chart and coding activity</strong></summary>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=husnain-ce&amp;hide_border=true&amp;area=true&amp;height=300&amp;bg_color=0D1117&amp;color=E6EDF3&amp;line=00E0A4&amp;point=00E0A4" alt="GitHub contribution activity over the last 31 days" width="100%"/>
+
+[![WakaTime coding activity](https://wakatime.com/badge/user/8cc8aa38-4041-409b-9d27-a85e5b897ad4.svg?style=flat-square&logo=wakatime)](https://wakatime.com/@8cc8aa38-4041-409b-9d27-a85e5b897ad4)
+
+</div>
+
+</details>
 
 ## Selected GitHub projects
 
@@ -133,40 +169,6 @@ I’m open to security consulting, engineering workshops, and research collabora
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-05122A?style=for-the-badge&logo=elasticsearch&logoColor=005571)
 ![Prometheus](https://img.shields.io/badge/Prometheus-05122A?style=for-the-badge&logo=prometheus&logoColor=E6522C)
 ![Grafana](https://img.shields.io/badge/Grafana-05122A?style=for-the-badge&logo=grafana&logoColor=F46800)
-
-</details>
-
-<details>
-<summary><strong>GitHub activity and stats</strong></summary>
-
-<div align="center">
-
-### Stats
-
-<a href="https://github.com/husnain-ce">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=husnain-ce&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=husnain-ce&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-
-### Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=husnain-ce&theme=gotham&hide_border=true)
-
-### Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=husnain-ce&theme=github-dark&hide_border=true&area=true&height=300&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FF6B6B" alt="GitHub Activity Graph" width="100%"/>
-
-### Coding Activity
-
-[![wakatime](https://wakatime.com/badge/user/8cc8aa38-4041-409b-9d27-a85e5b897ad4.svg?style=for-the-badge&logo=wakatime)](https://wakatime.com/@8cc8aa38-4041-409b-9d27-a85e5b897ad4)
-
-### Metrics
-
-[![Total Stars](https://img.shields.io/github/stars/husnain-ce?affiliations=OWNER%2CCOLLABORATOR%2CORGANIZATION_MEMBER&label=Total%20Stars&logo=github&logoColor=white&style=for-the-badge&color=FFD700)](https://github.com/husnain-ce?tab=repositories&q=&type=&language=&sort=stargazers)
-[![Followers](https://img.shields.io/github/followers/husnain-ce?label=Followers&logo=github&logoColor=white&style=for-the-badge&color=1F6FEB)](https://github.com/husnain-ce?tab=followers)
-[![Monthly Commits](https://img.shields.io/github/commit-activity/m/husnain-ce?label=Monthly%20Commits&logo=github&logoColor=white&style=for-the-badge&color=58A6FF)](https://github.com/husnain-ce)
-
-</div>
 
 </details>
 

@@ -36,6 +36,23 @@ I’ve built security products, led assessment programs, and helped engineering 
 - **Security governance:** translating findings into risk decisions, remediation priorities, and audit evidence.
 - **Practical training:** secure coding, cloud security, and AI security workshops for engineering teams.
 
+## Governance, risk & compliance
+
+I help teams turn security requirements into controls they can operate and evidence they can show.
+
+- **ISO/IEC 27001:2022:** information security management system (ISMS) readiness, gap assessments, risk registers, Statement of Applicability support, and audit evidence.
+- **Risk and remediation:** map application, cloud, and access-control findings to control owners, priorities, and follow-up evidence.
+- **Gulf compliance:** map relevant controls to Saudi NCA Essential Cybersecurity Controls (ECC) and the SAMA Cyber Security Framework where applicable.
+
+## Certifications & training
+
+- **OSCP** · OffSec Certified Professional
+- **ISO/IEC 27001:2022 Information Security Executive** · SkillFront
+- **HCIA Security** and **HCIA Routing & Switching** · Huawei
+- **Additional training:** Advanced Python - Reconnaissance, Python for Cyber Security, and Cyber Security and Computer Forensics.
+
+[More about my background and training](https://www.aqsec.co/instructors/muhammad-husnain-sarwar)
+
 ## Three questions I ask before an agent goes live
 
 1. **What can it touch?** Give each tool only the permissions and data it needs.

@@ -104,6 +104,8 @@ I help teams turn security requirements into controls they can operate and evide
 | [Email Security Checklists](https://github.com/husnain-ce/email-security-checklists) | A review checklist covering sender authentication, data loss prevention, and email operations. |
 | [AWS IAM Access Analyzer sample](https://github.com/husnain-ce/automated-iam-access-analyzer) | A reference implementation for reviewing IAM role permissions and refining them toward least privilege. |
 | [AI Platforms Directory](https://github.com/husnain-ce/AI-Platforms-Directory) | A directory of AI and LLM platforms, references, and cheat sheets. |
+| [BrandSync](https://github.com/husnain-ce/brandsync) | A prototype for managing profile images and banners across platforms from one place. |
+| [Tech Detection XXL](https://github.com/husnain-ce/Technology-Detection) | A web technology fingerprint dataset and matcher for inventorying sites you own or are authorized to assess. |
 
 ## Cyber Evangelists project spotlight
 
@@ -112,6 +114,8 @@ I help teams turn security requirements into controls they can operate and evide
 | [ThreatMon Research Assistant](https://github.com/cyber-evangelists/threat-mon-rag) | A question-and-answer prototype for ThreatMon indicators and reports, using retrieval-augmented generation and a FastAPI WebSocket interface. |
 | [Threat intelligence microservices prototype](https://github.com/cyber-evangelists/ioc-mircoservice) | A related experiment that organizes threat-intelligence lookup as microservices. |
 | [FastAPI User Management](https://github.com/cyber-evangelists/orm-odm) | A backend reference that compares MongoDB and SQLite data models for the same user-management API. |
+| [Document Q&A](https://github.com/cyber-evangelists/QA-Rag) | A prototype for asking questions about local PDFs, with Elasticsearch for retrieval. |
+| [PST to MBOX Converter](https://github.com/cyber-evangelists/pst_parser) | A Python utility for mailbox conversion and migration between archive formats. |
 
 ## Endpoint security research
 

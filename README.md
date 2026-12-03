@@ -4,99 +4,53 @@
 
 # Muhammad Husnain
 
-**AI & Cyber Security Lead · Technology Head for Cyber Security Products**
+**Founder & CEO, AQSEC · OSCP · AI Security, AppSec & Cloud Security**
 
-Building enterprise security products at the intersection of AI, automation, and offensive security research.
+I build security controls teams can test, explain, and audit.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Cyber+Security+Lead;Technology+Head+%C2%B7+Cyber+Security+Products;Python+%C2%B7+Go+%C2%B7+AI%2FML+%C2%B7+Offensive+Security)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Secure+AI+agents;Build+safer+APIs+and+cloud+systems;Turn+findings+into+fixes)](https://git.io/typing-svg)
 
 [![Website](https://img.shields.io/badge/Website-aqsec.co-58A6FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aqsec.co)
-[![Company](https://img.shields.io/badge/Cyber_Evangelists-%7C_AQSEC-05122A?style=for-the-badge&logo=shield&logoColor=3FB950)](https://aqsec.co)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Husnain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadhusnainsarwar/)
 [![Profile Views](https://komarev.com/ghpvc/?username=husnain-ce&abbreviated=true&color=58A6FF)](https://github.com/husnain-ce)
 
 </div>
 
----
+## What I’m building
 
-## About
+I lead [AQSEC](https://aqsec.co), where we help teams secure their applications, cloud infrastructure, and AI workflows. I also build **AQIRA**, an exposure-management product in development. The goal is to turn asset discovery into a short, defensible list of what to fix first.
 
-- **Current:** AI & Cyber Security Lead at **Cyber Evangelists** · Technology Head, **AQSEC**
-- **Focus:** AI-powered security platforms, ASM, IAM, API security, LLM security
-- **Leadership:** Leading 15–25 security professionals across product and research initiatives
-- **Open to:** Consulting engagements, research collaborations, and strategic security initiatives
+- **AI agent security:** scope tool permissions, require human approval for sensitive actions, and record what actually happened.
+- **Application and cloud security:** review APIs and identity boundaries, then give engineers fixes they can verify.
+- **Security readiness:** turn technical findings into remediation priorities and evidence for control owners.
+- **Training:** run hands-on sessions on secure coding, cloud security, and AI agent controls.
 
----
+## Three questions I ask before an agent goes live
 
-## Featured Projects
+1. **What can it touch?** Give each tool only the permissions and data it needs.
+2. **Who can approve the action?** Bind approval to the specific action. If the recipient changes, ask again.
+3. **What can we prove afterward?** Record what the agent requested, what the person approved, and what the system actually did.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Selected GitHub projects
 
-### [HackBot](https://github.com/husnain-ce/HackBot)
+| Project | What you’ll find |
+| --- | --- |
+| [API Security Resources](https://github.com/husnain-ce/awesome-api-security) | A curated collection of API security references and tools. |
+| [Email Security Checklists](https://github.com/husnain-ce/email-security-checklists) | A review checklist covering sender authentication, data loss prevention, and email operations. |
+| [AWS IAM Access Analyzer sample](https://github.com/husnain-ce/automated-iam-access-analyzer) | A reference implementation for reviewing IAM role permissions and refining them toward least privilege. |
+| [AI Platforms Directory](https://github.com/husnain-ce/AI-Platforms-Directory) | A directory of AI and LLM platforms, references, and cheat sheets. |
 
-AI cybersecurity assistant for Q&A, code analysis, and scan review.
+## Speaking & workshops
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM-412991?style=flat-square&logo=openai&logoColor=white)
+**DevFest Cloud Lahore 2026 · December 5, 2026**  
+*Securing AI Agents in the Cloud: Least Privilege, Human Approval, and Audit Logs*
 
-</td>
-<td width="50%" valign="top">
+The session uses a fictional support workflow to show what happens when an agent asks for an out-of-scope ticket or tries to send a reply that nobody approved.
 
-### [Technology-Detection](https://github.com/husnain-ce/Technology-Detection)
+I’m open to security consulting, engineering workshops, and research collaborations in AppSec, cloud security, and AI agent security.
 
-Open dataset and Python matcher for web technology fingerprinting with WhatWeb and Wappalyzer integration.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [shodan-cloud-docker](https://github.com/husnain-ce/shodan-cloud-docker)
-
-Cloud asset discovery across providers via Shodan dorks — domain-driven exposure mapping.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### [web-recon-automation](https://github.com/husnain-ce/web-recon-automation)
-
-Automated subdomain enumeration, port scanning, and directory discovery pipeline.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [awesome-api-security](https://github.com/husnain-ce/awesome-api-security)
-
-Curated open-source API security tools and resources for the community.
-
-![Markdown](https://img.shields.io/badge/Markdown-05122A?style=flat-square&logo=markdown&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### [AI-Platforms-Directory](https://github.com/husnain-ce/AI-Platforms-Directory)
-
-Global AI and LLM platforms directory with links, lists, and cheatsheets.
-
-![Markdown](https://img.shields.io/badge/Markdown-05122A?style=flat-square&logo=markdown&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
-
-## Technical Expertise
+<details>
+<summary><strong>Technical toolkit</strong></summary>
 
 ### Languages
 
@@ -155,9 +109,10 @@ Global AI and LLM platforms directory with links, lists, and cheatsheets.
 ![Prometheus](https://img.shields.io/badge/Prometheus-05122A?style=for-the-badge&logo=prometheus&logoColor=E6522C)
 ![Grafana](https://img.shields.io/badge/Grafana-05122A?style=for-the-badge&logo=grafana&logoColor=F46800)
 
----
+</details>
 
-## GitHub Analytics
+<details>
+<summary><strong>GitHub activity and stats</strong></summary>
 
 <div align="center">
 
@@ -188,7 +143,7 @@ Global AI and LLM platforms directory with links, lists, and cheatsheets.
 
 </div>
 
----
+</details>
 
 ## Connect
 

@@ -25,6 +25,7 @@ I’ve built security products, led assessment programs, and helped engineering 
 | **[AQSEC](https://aqsec.co) · Founder & CEO** | Lead cybersecurity consulting and practical training across application security, cloud security, governance, and secure development. |
 | **[Cyber Evangelists](https://github.com/cyber-evangelists) · Founder & Security Lead** | Led security assessments, risk reviews, awareness programs, and incident-response exercises for finance and technology teams. |
 | **[Resecurity](https://www.resecurity.com/about-resecurity) · Former VAPT Automation Product Lead Consultant** | Worked on making vulnerability assessments more consistent across web applications, APIs, and infrastructure. |
+| **[GlowBug Technologies](https://glowbugtech.com/) · Technical Lead, SafeSense** | Technical leadership on a student cybersecurity and digital safety initiative. |
 | **[Simplex Technology Solutions](https://simplexsuite.com/) · GRC Manager** | Worked on ISO 27001 readiness, cloud and access-control reviews, and turning audit findings into remediation priorities and evidence. |
 | **[Attack Insights](https://attackinsights.ai/) · Co-founder & former CTO** | Led the external attack surface management product from concept and MVP to launch, helping security teams see and prioritize internet-facing exposure. |
 | **Surfaceer · Former Product Lead** | Worked on security product development, with a focus on attack surface management and threat intelligence. |
@@ -103,6 +104,19 @@ I help teams turn security requirements into controls they can operate and evide
 | [Email Security Checklists](https://github.com/husnain-ce/email-security-checklists) | A review checklist covering sender authentication, data loss prevention, and email operations. |
 | [AWS IAM Access Analyzer sample](https://github.com/husnain-ce/automated-iam-access-analyzer) | A reference implementation for reviewing IAM role permissions and refining them toward least privilege. |
 | [AI Platforms Directory](https://github.com/husnain-ce/AI-Platforms-Directory) | A directory of AI and LLM platforms, references, and cheat sheets. |
+
+## Cyber Evangelists project spotlight
+
+| Project | What the repository demonstrates |
+| --- | --- |
+| [ThreatMon Research Assistant](https://github.com/cyber-evangelists/threat-mon-rag) | A question-and-answer prototype for ThreatMon indicators and reports, using retrieval-augmented generation and a FastAPI WebSocket interface. |
+| [Threat intelligence microservices prototype](https://github.com/cyber-evangelists/ioc-mircoservice) | A related experiment that organizes threat-intelligence lookup as microservices. |
+| [FastAPI User Management](https://github.com/cyber-evangelists/orm-odm) | A backend reference that compares MongoDB and SQLite data models for the same user-management API. |
+
+## Endpoint security research
+
+- **Keyboard monitoring and privacy:** research on unauthorized input capture, with a defensive focus on investigating unexpected monitoring and protecting sensitive input.
+- **Windows NTFS alternate data streams (ADS):** file-system research on why ordinary file listings can miss useful forensic evidence and what defenders should account for during triage.
 
 ## Workshops & collaboration
 

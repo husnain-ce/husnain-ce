@@ -16,14 +16,25 @@ I build security controls teams can test, explain, and audit.
 
 </div>
 
-## What I’m building
+## Work & products
 
-I lead [AQSEC](https://aqsec.co), where we help teams secure their applications, cloud infrastructure, and AI workflows. I also build **AQIRA**, an exposure-management product in development. The goal is to turn asset discovery into a short, defensible list of what to fix first.
+I’ve built security products, led assessment programs, and helped engineering teams turn findings into fixes they can verify.
 
-- **AI agent security:** scope tool permissions, require human approval for sensitive actions, and record what actually happened.
-- **Application and cloud security:** review APIs and identity boundaries, then give engineers fixes they can verify.
-- **Security readiness:** turn technical findings into remediation priorities and evidence for control owners.
-- **Training:** run hands-on sessions on secure coding, cloud security, and AI agent controls.
+| Work | What I did |
+| --- | --- |
+| **[AQSEC](https://aqsec.co) · Founder & CEO** | Lead cybersecurity consulting and practical training across application security, cloud security, governance, and secure development. |
+| **[Cyber Evangelists](https://github.com/cyber-evangelists) · Founder & Security Lead** | Led security assessments, risk reviews, awareness programs, and incident-response exercises for finance and technology teams. |
+| **[Resecurity](https://www.resecurity.com/about-resecurity) · Former VAPT Automation Product Lead Consultant** | Worked on making vulnerability assessments more consistent across web applications, APIs, and infrastructure. |
+| **Attack Insights · Co-founder & former CTO** | Led the external attack surface management product from concept and MVP to launch, helping security teams see and prioritize internet-facing exposure. |
+| **Surfaceer · Former Product Lead** | Worked on security product development, with a focus on attack surface management and threat intelligence. |
+| **AQIRA · In development at AQSEC** | Building an exposure-management product that turns asset discovery into a short, defensible list of what to fix first. |
+
+## Areas I work in
+
+- **AI agent security:** scoped tool permissions, human approval for sensitive actions, and audit records.
+- **Application and cloud security:** API reviews, cloud identity, and remediation that engineers can verify.
+- **Security governance:** translating findings into risk decisions, remediation priorities, and audit evidence.
+- **Practical training:** secure coding, cloud security, and AI security workshops for engineering teams.
 
 ## Three questions I ask before an agent goes live
 
@@ -40,14 +51,11 @@ I lead [AQSEC](https://aqsec.co), where we help teams secure their applications,
 | [AWS IAM Access Analyzer sample](https://github.com/husnain-ce/automated-iam-access-analyzer) | A reference implementation for reviewing IAM role permissions and refining them toward least privilege. |
 | [AI Platforms Directory](https://github.com/husnain-ce/AI-Platforms-Directory) | A directory of AI and LLM platforms, references, and cheat sheets. |
 
-## Speaking & workshops
+## Workshops & collaboration
 
-**DevFest Cloud Lahore 2026 · December 5, 2026**  
-*Securing AI Agents in the Cloud: Least Privilege, Human Approval, and Audit Logs*
+I run hands-on security workshops for developers and security teams. We work through one realistic scenario, make the fix, and agree on what evidence shows it worked.
 
-The session uses a fictional support workflow to show what happens when an agent asks for an out-of-scope ticket or tries to send a reply that nobody approved.
-
-I’m open to security consulting, engineering workshops, and research collaborations in AppSec, cloud security, and AI agent security.
+I’m open to security consulting, engineering workshops, and research collaborations in AppSec, cloud security, and AI security.
 
 <details>
 <summary><strong>Technical toolkit</strong></summary>
